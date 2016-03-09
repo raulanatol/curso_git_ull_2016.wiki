@@ -36,5 +36,5 @@ Para darle el kudo a un anuario:
 :+1: Más divertido
 `
 
-
+Sólo se puede dar uno de cada :P y no sirve a si mismo o su propio anuario.
 
