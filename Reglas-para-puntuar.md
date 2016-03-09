@@ -1,6 +1,6 @@
 Las reglas para puntuar son las siguientes:
 
-# Puntuaciones del los alumnos
+# Puntuaciones de los alumnos
 Cada alumno tiene 4 kudos (votos) que tendrá que dar a:
 
 ## Primer kudo
